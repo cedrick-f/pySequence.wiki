@@ -8,7 +8,7 @@ Il est élaboré en relation avec le _programme_ et le _document d'accompagnemen
 # Table des matières #
 
 
-  * [Installation](Installation.md)
-  * [Fonctionnalités](Fonctionnalites.md)
-  * [Utilisation](Utilisation.md)
-  * F.A.Q.
+  * [Installation](Installation)
+  * [Fonctionnalités](Fonctionnalites)
+  * [Utilisation](Utilisation)
+  * [F.A.Q.](FAQ)
