@@ -37,14 +37,8 @@ _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Ind
 ---
 
 
-# Téléchargement #
-pySequence existe :
-pour Windows :
-  * en version "portable" (idéale pour utilisation sur des dossiers partagés : réseaux, Dropbox, ...)
-  * en version "installable"
-
-pour Linux ou Mac :
-possible à partir des sources ...
+## Téléchargement ##
+[Page de téléchargement]()
 
 
 ---
