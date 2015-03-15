@@ -3,5 +3,13 @@
   * [Installation](Installation)
   * [Fonctionnalités](Fonctionnalites)
   * [Utilisation](Utilisation)
+   - [Présentation générale](Presentation)
+   - [Première utilisation](Premiere_utilisation)
+   - [Élaboration d'une séquence](Elaboration_sequence)
+   - [Élaboration d'une fiche projet](Elaboration_projet)
+   - [Lier des fichiers aux activités](lier_fichiers)
+   - [Ouverture/Enregistrement d'une séquence](ouverture_enregistrement)
+   - [Alarme effectif ou matériel](Alarme)
+   - Configuration de la fiche de séquence
   * [F.A.Q.](FAQ)
 - [Contact](Contact)
