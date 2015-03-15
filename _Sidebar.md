@@ -1,3 +1,3 @@
 [Accueil](home)
 
-[Sommaire de l'aide](Aide)
+ * [Sommaire de l'aide](Aide)
