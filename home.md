@@ -1,4 +1,7 @@
-[[images/Logo.png]] #pySéquence#
+[[images/Logo.png|frame|align=center]]
+
+# pySéquence #
+
 _**pySequence**_ est un logiciel **[libre](http://www.gnu.org/licenses/gpl.html)** qui permet d'aider les professeurs de _**Sciences Industrielles de l'Ingénieur**_ à :
   * élaborer des séquences pédagogiques
   * décrire et valider des projets
