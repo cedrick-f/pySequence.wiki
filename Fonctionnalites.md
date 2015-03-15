@@ -3,7 +3,7 @@
 
 
 
-## Aide à l'élaboration de séquences pédagogiques : ##
+## Aide à l'élaboration de [séquences pédagogiques](Elaboration_sequence) : ##
   * Structure d'une **séquence pédagogique**
   * Présentation sous forme de fiche de séquence,
     * interactive (affichage d'informations, de liens ...),
@@ -28,7 +28,7 @@ Plus d'informations : [Séquences pédagogiques](Fonctionalite_Seq)
 
 
 
-## Aide à la validation de projets ##
+## Aide à la validation de [projets](Elaboration_projet) ##
   * Structure du **projet**
   * Présentation sous forme de fiche,
     * interactive (affichage d'informations, de liens ...),
