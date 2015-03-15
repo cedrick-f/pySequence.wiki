@@ -12,16 +12,18 @@ Tout d'abord, allez consulter le fichier `sequence.exe.log` dans le dossier /bin
 
 **Alors** installez [Package redistribuable Microsoft Visual C++ 2008](http://www.microsoft.com/downloads/fr-fr/confirmation.aspx?FamilyID=9B2DA534-3E03-4391-8A4D-074B9F2BC1BF&displaylang=fr)
 
-**Sinon** [contactez les auteurs](Contact.md)
+**Sinon** [contactez les auteurs](Contact)
 
 
 ---
 
 
-## Est-ce que pySéquence existe pour MAC ? ##
-Pas encore, mais on y travaille.
+## Est-ce que pySéquence existe pour MAC/Linux? ##
+En théorie OUI, en pratique pas encore : 
 
-Néanmoins, une ébauche de [procédure](InstallationMAC.md) existe pour installer pySéquence sur MAC.
+Une ébauche de [procédure](InstallationMAC.md) existe pour installer pySéquence sur MAC ou Linux.
+
+Mais nous espérons l'aide d'utilisateurs de Mac ou de Linux.
 
 
 ---
@@ -31,7 +33,10 @@ Néanmoins, une ébauche de [procédure](InstallationMAC.md) existe pour install
 **Oui !**
 
 Potentiellement, n'importe quel programme peut être intégré à pySéquence.
-Il suffit de suivre [cette procédure](Nouveau_programme.md)... et ne pas oublier de faire partager votre travail.
+
+Il suffit de suivre [cette procédure](Nouveau_programme)...
+
+et ne pas oublier de **partager** votre travail.
 
 
 ---
