@@ -8,27 +8,27 @@ _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Ind
   * S-SI (**Sciences de l'ingénieur** du bac S)
 prochainement :
   * Technologie collège
-  * et potentiellement [n'importe quel programme d'enseignement](Nouveau_programme.md).
+  * et potentiellement [n'importe quel programme d'enseignement](Nouveau_programme).
 
 [contact](test)
 ---
 
 
 ## Fonctionnalités ##
-### Aide à l'élaboration de [séquences pédagogiques](Fonctionalite_Seq.md) : ###
+### Aide à l'élaboration de [séquences pédagogiques](Fonctionalite_Seq) : ###
   * Structure d'une **séquence pédagogique**
   * Présentation sous forme de fiche de séquence,
   * Nombreux outils d'aide
-[Quelques captures d'écran de fiches de séquence](captures_ecran.md)
-[Quelques exemples de fiches de séquence](ExemplesSequences.md)
+[Quelques captures d'écran de fiches de séquence](captures_ecran)
+[Quelques exemples de fiches de séquence](ExemplesSequences)
 
-### Aide à la validation de [projets](Fonctionnalite_Prj.md) ###
+### Aide à la validation de [projets](Fonctionnalite_Prj) ###
   * Structure du **projet**
   * Présentation sous forme de fiche,
   * Nombreux outils d'aide
-  * Génération de la **fiche de validation** conforme aux BO 2014 ![http://pysequence.googlecode.com/svn/trunk/images_aide/nouveau.gif](http://pysequence.googlecode.com/svn/trunk/images_aide/nouveau.gif)
+  * Génération de la **fiche de validation** conforme aux BO 2014 ![http://pysequence.googlecode.com/svn/trunk/images_aide/nouveau.gif](images/nouveau.gif)
 
-[Quelques exemples de fiches de projet](ExemplesProjets.md)
+[Quelques exemples de fiches de projet](ExemplesProjets)
 
 
 ---
@@ -48,7 +48,7 @@ possible à partir des sources ...
 
 
 # Documentation #
-  * [Aide](Aide.md) en ligne de pySequence.
+  * [Aide](Aide) en ligne de pySequence.
   * Quelques exemples sont fournis avec les packs.
 
 
@@ -73,9 +73,3 @@ Pour ceux qui souhaitent intervenir sur le code, voici les prérequis :
 
 Et merci à David Woods pour son module [PyRTFParser](http://www.transana.org/developers/PyRTFParser/)
 
-
----
-
-
-# Capture d'écran #
-![http://pysequence.googlecode.com/svn/trunk/images_aide/CaptureEcran.png](http://pysequence.googlecode.com/svn/trunk/images_aide/CaptureEcran.png)
