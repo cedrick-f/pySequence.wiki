@@ -38,7 +38,7 @@ _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Ind
 
 
 ## Téléchargement ##
-[Page de téléchargement]()
+[Page de téléchargement](https://github.com/cedrick-f/pySequence/releases)
 
 
 ---
