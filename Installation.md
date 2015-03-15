@@ -3,7 +3,9 @@
 
 ## Téléchargement ##
 
-Télécharger la dernière version de _**pySequence**_ depuis la [page de téléchargement](https://drive.google.com/folderview?id=0B2jxnxsuUscPX0tFLVN0cF91TGc&usp=sharing#list).
+Télécharger la dernière version de _**pySequence**_ depuis la [page de téléchargement]()
+
+[anciennes versions](https://drive.google.com/folderview?id=0B2jxnxsuUscPX0tFLVN0cF91TGc&usp=sharing#list).
 
 ...ou des versions antérieures sur la [page de téléchargements](http://code.google.com/p/pysequence/downloads/list) (mais je ne vois pas l'intérêt)
 
