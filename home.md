@@ -10,7 +10,7 @@ prochainement :
   * Technologie collège
   * et potentiellement [n'importe quel programme d'enseignement](Nouveau_programme.md).
 
-
+[contact](contact.md)
 ---
 
 
