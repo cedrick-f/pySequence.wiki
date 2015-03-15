@@ -6,11 +6,10 @@ _**pySequence**_ est un logiciel **[libre](http://www.gnu.org/licenses/gpl.html)
 _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Industrielles de l'Ingénieur](http://fr.wikipedia.org/wiki/Sciences_de_l%27ing%C3%A9nieur)**_ enseignant dans les filières :
   * STI2D (**enseignements technologiques transversaux** et de **spécialité**)
   * S-SI (**Sciences de l'ingénieur** du bac S)
-prochainement :
   * Technologie collège
-  * et potentiellement [n'importe quel programme d'enseignement](Nouveau_programme).
+  * STS Electrotechnique et Systèmes Numériques (en travaux !)
+  * et potentiellement [n'importe quel programme d'enseignement](Nouveau_programme)...
 
-[contact](test)
 ---
 
 
@@ -19,6 +18,7 @@ prochainement :
   * Structure d'une **séquence pédagogique**
   * Présentation sous forme de fiche de séquence,
   * Nombreux outils d'aide
+
 [Quelques captures d'écran de fiches de séquence](captures_ecran)
 [Quelques exemples de fiches de séquence](ExemplesSequences)
 
@@ -26,7 +26,7 @@ prochainement :
   * Structure du **projet**
   * Présentation sous forme de fiche,
   * Nombreux outils d'aide
-  * Génération de la **fiche de validation** conforme aux BO 2014 ![http://pysequence.googlecode.com/svn/trunk/images_aide/nouveau.gif](images/nouveau.gif)
+  * Génération de la **fiche de validation** conforme aux BO 2014 ![Noueau](images/nouveau.gif)
 
 [Quelques exemples de fiches de projet](ExemplesProjets)
 
