@@ -44,7 +44,7 @@ _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Ind
 ---
 
 
-# Documentation #
+## Documentation ##
   * [Aide](Aide) en ligne de pySequence.
   * Quelques exemples sont fournis avec les packs.
 
@@ -52,7 +52,7 @@ _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Ind
 ---
 
 
-# Développement #
+## Développement ##
 _**pySequence**_ est développé par _Cédrick FAURY_ et _Jean-Claude FRICOU_
 
 Toutes les bonnes volontés pour le développement de _**pySequence**_ sont les bienvenues.
