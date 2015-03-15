@@ -23,11 +23,16 @@ _[Haut de page](Premiere_utilisation)_
 
 Avant de démarrer la création d'un document, il est préférable de **configurer** correctement la **[classe](Classe)** :
   * **type d'enseignement** (STI2D ETT ou spécialité, SSI, ...)
-> > [[images/type_d_enseignement.png]]
+
+[[images/type_d_enseignement.png]]
   * nom de l'**établissement** (acédémie, ville, lycée ou collège)
+
+[[images/etablissement.png]]
   * **découpage de la classe** en groupes
+
+[[images/decoupage_classe.png]]
  
-Remarque : en STI2D, les **centres d'intérêt** ne sont pas imposés par le B.O.. Par défaut, pySéquence utilise ceux définis pour l'académie de **Clermont-Ferrand**, mais il est possible de les [modifier](Modifier_programme))
+_Remarque : en STI2D, les **centres d'intérêt** ne sont pas imposés par le B.O.. Par défaut, pySéquence utilise ceux définis pour l'académie de **Clermont-Ferrand**, mais il est possible de les [modifier](Modifier_programme))_
 
 
 _[Haut de page](Premiere_utilisation)_
