@@ -1,6 +1,5 @@
 # Utilisation #
 
-  1. [Installation](Installation)
   1. [Présentation générale](Presentation)
   1. [Première utilisation](Premiere_utilisation)
   1. [Élaboration d'une séquence](Elaboration_sequence)
