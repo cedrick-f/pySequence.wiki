@@ -21,7 +21,7 @@ Tout d'abord, allez consulter le fichier `sequence.exe.log` dans le dossier /bin
 ## Est-ce que pySéquence existe pour MAC/Linux? ##
 En théorie OUI, en pratique pas encore : 
 
-Une ébauche de [procédure](InstallationMAC.md) existe pour installer pySéquence sur MAC ou Linux.
+Une ébauche de [procédure](InstallationMAC) existe pour installer pySéquence sur MAC ou Linux.
 
 Mais nous espérons l'aide d'utilisateurs de Mac ou de Linux.
 
