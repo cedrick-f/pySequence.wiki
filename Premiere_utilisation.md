@@ -27,10 +27,10 @@ Avant de démarrer la création d'un document, il est préférable de **configur
   * nom de l'**établissement** (acédémie, ville, lycée ou collège)
   * **découpage de la classe** en groupes
  
-Remarque : en STI2D, les **centres d'intérêt** ne sont pas imposés par le B.O.. Par défaut, pySéquence utilise ceux définis pour l'académie de **Clermont-Ferrand**, mais il est possible de les [modifier](Modifier_programme.md))
+Remarque : en STI2D, les **centres d'intérêt** ne sont pas imposés par le B.O.. Par défaut, pySéquence utilise ceux définis pour l'académie de **Clermont-Ferrand**, mais il est possible de les [modifier](Modifier_programme))
 
 
-_[Haut de page](Premiere_utilisation.md)_
+_[Haut de page](Premiere_utilisation)_
 
 ---
 
@@ -38,10 +38,7 @@ _[Haut de page](Premiere_utilisation.md)_
 Il est possible de conserver pour les futures fiches de séquence certains paramètres de classe :
   * l'**effectif** et le **découpage** en groupes
   * l'établissement
-  * les **centres d'intérêt** choisis pour l'ETT (impossible à partir de la version 5 : voir [classe](Classe.md))
-
-Une fois les paramètres choisis (voir [Modification des Centres d'Intérêt](ModificationCI.md)), cliquer sur le bouton ![http://pysequence.googlecode.com/svn/trunk/images_aide/Bouton_valid_pref.png](http://pysequence.googlecode.com/svn/trunk/images_aide/Bouton_valid_pref.png). : les paramètres sont alors sauvegardés dans un fichier nommé _sequence.cfg_. Il seront automatiquement utilisés lors de la création des futures fiches. Toutefois, les fichiers .seq créés avec d'autres paramètres les conserveront.
-
+  
 Pour rétablir les paramètres de classe par défaut, cliquer sur le bouton [[images/Bouton_defaut_pref.png]]
 
 
