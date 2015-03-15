@@ -12,6 +12,7 @@ et utilise les modules suivants :
   * [xhtml2pdf](https://pypi.python.org/pypi/xhtml2pdf/)
   * [html5lib](https://github.com/html5lib/html5lib-python/releases/tag/1.0b3)
   * [comtypes](https://pypi.python.org/pypi/comtypes)
+  * [pyperclip](https://pypi.python.org/pypi/pyperclip/)
 
 et pour la création de packages : 
   * [cx_freeze](https://pypi.python.org/pypi?:action=display&name=cx_Freeze&version=4.3.4)
