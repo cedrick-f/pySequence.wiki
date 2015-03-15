@@ -28,6 +28,8 @@ _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Ind
   * Nombreux outils d'aide
   * Génération de la **fiche de validation** conforme aux BO 2014 ![Nouveau](images/C.gif)
 
+![](images/nouveau.gif)
+
 [Quelques exemples de fiches de projet](ExemplesProjets)
 
 
