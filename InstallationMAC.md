@@ -30,4 +30,4 @@ L'idéal est d'utiliser svn, ce qui garantie d'avoir toujours la dernière versi
 Il "suffit" de lancer le fichier src/sequence.py...
 
 Il va immanquablement se produire plein d'erreurs !
-Merci de [contacter les auteurs](Contact.md) pour qu'on règle ça.
+Merci de [contacter les auteurs](Contact) pour qu'on règle ça.
