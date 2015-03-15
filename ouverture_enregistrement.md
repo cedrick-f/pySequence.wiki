@@ -1,11 +1,11 @@
 # Ouverture/enregistrement #
 
-Add your content here.
+## Ouvrir ##
+Depuis le menu : **Fichier > Ouvrir**
 
+Depuis la barre d'outils : [[images/Bouton_ouvrir.png]]
 
-# Details #
+## Enregistrer ##
+Depuis le menu : **Fichier > Enregistrer** ou **Fichier > Enregistrer sous**
 
-Add your content here.  Format your content with:
-  * Text in **bold** or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
+Depuis la barre d'outils : [[images/Bouton_enregistrer.png]] ou [[images/Bouton_enregistrer_sous.png]]
