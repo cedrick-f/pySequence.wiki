@@ -9,7 +9,7 @@ Pour télécharger les fichiers faire un clic-droit puis "Enregistrer la cible d
 
 
 ## Projets EE ##
-  * fichier .prj : ["Abris de bus"](exemples/EE_abrisdebus.prj)
+  * fichier .prj : ["Abris de bus"](blob/master/exemples/EE_abrisdebus.prj)
 
   * fiche en svg : ["Abris de bus"](http://pysequence.googlecode.com/svn/trunk/images_aide/EE_abrisdebus.svg)
 
