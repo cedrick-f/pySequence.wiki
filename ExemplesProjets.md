@@ -4,18 +4,18 @@ _Merci aux auteurs !!_
 Pour télécharger les fichiers faire un clic-droit puis "Enregistrer la cible du lien sous ..."
 
 ## Projets ITEC ##
-  * fichier .prj : [Eco-passerelle](http://pysequence.googlecode.com/svn/trunk/images_aide/ITEC_eco-passerelle.prj)
+  * fichier .prj : [Eco-passerelle](https://github.com/cedrick-f/pySequence/blob/master/exemples/ITEC_eco-passerelle.prj)
   * fiche en svg : [EcoPasserelle](EcoPasserelle.md)
 
 
 ## Projets EE ##
-  * fichier .prj : ["Abris de bus"](blob/master/exemples/EE_abrisdebus.prj)
+  * fichier .prj : ["Abris de bus"](https://github.com/cedrick-f/pySequence/blob/master/exemples/EE_abrisdebus.prj)
 
   * fiche en svg : ["Abris de bus"](http://pysequence.googlecode.com/svn/trunk/images_aide/EE_abrisdebus.svg)
 
 
 ## Projets SIN ##
-  * fichier .prj : ["Site isolé"](http://pysequence.googlecode.com/svn/trunk/images_aide/Projet_site_isole.prj)
+  * fichier .prj : ["Site isolé"](https://github.com/cedrick-f/pySequence/blob/master/exemples/Projet_site_isole.prj)
 
   * fiche en svg : ["Site isolé"](http://pysequence.googlecode.com/svn/trunk/images_aide/Projet_site_isole.svg)
 
