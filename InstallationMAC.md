@@ -22,4 +22,4 @@ python wx_pysequence.py
 ```
 
 
-Merci de [contacter les auteurs](Contact) pour qu'on règle ça.
+Merci de [contacter les auteurs](Contact) en cas d'erreur...
