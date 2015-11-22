@@ -9,13 +9,13 @@ Au fur et à mesure de l'avancement de la procédure, cette page sera réactuali
 Cette procédure ne s'adresse donc qu'à des **utilisateurs confirmés** de MAC ou Linux, prêts à passer un peu de **temps** à participer à cette adaptation.
 
 
- 1) Installer [python et les modules nécessaires](LangageEtDependances)
+ 1) Installer [python et les modules nécessaires](Installation_Ubuntu.md)
 
 Certains modules sont spécifiques à Windows (utilisation de la base de registre, appels à Microsoft Excel, ...): il va donc y avoir quelques pertes de fonctionnalités.
 
  2) Télécharger les [sources](https://github.com/cedrick-f/pySequence/releases).
 
- 3) lancer le fichier src/sequence.py...
+ 3) lancer le fichier src/wx_pysequence.py...
 
 Il va immanquablement se produire quelques erreurs !
 Merci de [contacter les auteurs](Contact) pour qu'on règle ça.
