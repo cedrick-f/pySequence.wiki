@@ -13,6 +13,13 @@ et utilise les modules suivants :
   * [html5lib](https://github.com/html5lib/html5lib-python/releases/tag/1.0b3)
   * [comtypes](https://pypi.python.org/pypi/comtypes)
   * [pyperclip](https://pypi.python.org/pypi/pyperclip/)
+  * [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+L'installation des modules est facilité en installant [pip](https://pip.pypa.io/en/stable/installing/)
+Placer get-pip.py dans /Python27 puis lancer la commande "python get-pip.py".
+Un dossier "Scripts" est créé dans /Python27
+
+Pour installer les modules il suffit de lancer la commande "pip instal (nom du module)" dans /Python27/Scripts
 
 et pour la création de packages : 
   * [cx_freeze](https://pypi.python.org/pypi?:action=display&name=cx_Freeze&version=4.3.4)
