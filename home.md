@@ -8,7 +8,8 @@ _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Ind
   * STI2D (**enseignements technologiques transversaux** et de **spécialité**)
   * S-SI (**Sciences de l'ingénieur** du bac S)
   * Technologie collège
-  * STS Electrotechnique et Systèmes Numériques (en travaux !)
+  * STS Electrotechnique et Systèmes Numériques (Epreuve E5 et E6)
+  * STS Techniques et services en matériels agricole (Projet) 
   * et potentiellement [n'importe quel programme d'enseignement](Nouveau_programme)...
 
 ---
