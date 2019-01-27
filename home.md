@@ -3,6 +3,9 @@
 _**pySequence**_ est un logiciel **[libre](http://www.gnu.org/licenses/gpl.html)** qui permet d'aider les professeurs de _**Sciences Industrielles de l'Ingénieur**_ à :
   * élaborer des séquences pédagogiques
   * décrire et valider des projets
+  * établir une progression pédagogique
+
+**A PARTIR DE LA VERSION 8.1 PYSEQUENCE PREND EN COMPTE LA REFORME DU BAC AVEC LE NOUVEAU PROGRAMME STI2D (i2d, 2i2d) ET L'ENSEIGNEMENT DE SPECIALITE Sciences de l'Ingénieur.** 
 
 _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Industrielles de l'Ingénieur](http://fr.wikipedia.org/wiki/Sciences_de_l%27ing%C3%A9nieur)**_ enseignant dans les filières :
   * STI2D (**enseignements technologiques transversaux** et de **spécialité**)
