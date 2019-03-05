@@ -8,6 +8,10 @@ _**pySequence**_ est un logiciel **[libre](http://www.gnu.org/licenses/gpl.html)
 [[images/nouveau.gif]]
 **A PARTIR DE LA VERSION 8.1 PYSEQUENCE PREND EN COMPTE LA REFORME DU BAC 2021 AVEC LE NOUVEAU PROGRAMME STI2D (i2d, 2i2d) ET L'ENSEIGNEMENT DE SPECIALITE Sciences de l'Ingénieur.** 
 
+## Site web ##
+Site WEB pour les utilisateurs : [http://cedrick-f.github.io/pySequence](http://cedrick-f.github.io/pySequence)
+
+
 _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Industrielles de l'Ingénieur](http://fr.wikipedia.org/wiki/Sciences_de_l%27ing%C3%A9nieur)**_ enseignant dans les filières :
   * STI2D (**enseignements technologiques transversaux** et de **spécialité**)
   * S-SI (**Sciences de l'ingénieur** du bac S)
