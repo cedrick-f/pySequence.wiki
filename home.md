@@ -1,23 +1,31 @@
-# pySéquence #
+# pySéquence 8 #
 [[images/Logo.png]]
-_**pySequence**_ est un logiciel **[libre](http://www.gnu.org/licenses/gpl.html)** qui permet d'aider les professeurs de _**Sciences Industrielles de l'Ingénieur**_ à :
+_**pySequence 8**_ est un logiciel **[libre](http://www.gnu.org/licenses/gpl.html)** qui permet d'aider les professeurs à :
   * élaborer des séquences pédagogiques
   * décrire et valider des projets
   * établir une progression pédagogique
 
+Dans le domaine des _**Sciences de l'Ingénieur**_, des _**Sciences Industrielles**_ et d'_**Informatique**_
+
 [[images/nouveau.gif]]
-**A PARTIR DE LA VERSION 8.1 PYSEQUENCE PREND EN COMPTE LA REFORME DU BAC 2021 AVEC LE NOUVEAU PROGRAMME STI2D (i2d, 2i2d) ET L'ENSEIGNEMENT DE SPECIALITE Sciences de l'Ingénieur.** 
+**A PARTIR DE LA VERSION 8.1 _**pySequence 8**_ PREND EN COMPTE LA REFORME DU BAC 2021 AVEC LE NOUVEAU PROGRAMME STI2D (i2d, 2i2d) ET L'ENSEIGNEMENT DE SPECIALITE Sciences de l'Ingénieur.** 
 
 ## Site web ##
 Site WEB pour les utilisateurs : [http://cedrick-f.github.io/pySequence](http://cedrick-f.github.io/pySequence)
 
 
 _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Industrielles de l'Ingénieur](http://fr.wikipedia.org/wiki/Sciences_de_l%27ing%C3%A9nieur)**_ enseignant dans les filières :
-  * STI2D (**enseignements technologiques transversaux** et de **spécialité**)
-  * S-SI (**Sciences de l'ingénieur** du bac S)
+  * STI2D
+  * Spécialité SI (Baccalauréat général)
+  * Spécialité NSI (Baccalauréat général)
   * Technologie collège
-  * STS Electrotechnique et Systèmes Numériques (Epreuve E5 et E6)
-  * STS Techniques et services en matériels agricole (Projet) 
+  * STS :
+    * Electrotechnique et Systèmes Numériques (Épreuve E5 et E6)
+    * Techniques et services en matériels agricole (Projet) 
+    * CPI
+    * MV
+    * MS
+  * SNT seconde
   * et potentiellement [n'importe quel programme d'enseignement](Nouveau_programme)...
 
 ---
@@ -61,7 +69,7 @@ _**pySequence**_ s'adresse particulièrement aux professeurs de _**[Sciences Ind
 
 
 ## Développement ##
-_**pySequence**_ est développé par _Cédrick FAURY_ et _Jean-Claude FRICOU_
+_**pySequence 8**_ est développé par _Cédrick FAURY_ et _Jean-Claude FRICOU_
 
-Toutes les bonnes volontés pour le développement de _**pySequence**_ sont les bienvenues.
+Toutes les bonnes volontés pour le développement de _**pySequence 8**_ sont les bienvenues.
 Pour ceux qui souhaitent intervenir sur le code, voici les [prérequis](LangageEtDependances)
