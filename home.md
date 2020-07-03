@@ -6,7 +6,7 @@ _**pySequence 8**_ est un logiciel **[libre](http://www.gnu.org/licenses/gpl.htm
   * décrire et valider des **projets**
   * établir une **progression** pédagogique
 
-Dans le domaine des _**Sciences de l'Ingénieur**_, des _**Sciences Industrielles**_ et d'_**Informatique**_
+Dans les domaines des _**Sciences de l'Ingénieur**_, des _**Sciences Industrielles**_ et de l'_**Informatique**_
 
 [[images/nouveau.gif]]
 **A PARTIR DE LA VERSION 8.1 _**pySequence 8**_ PREND EN COMPTE LA REFORME DU BAC 2021 AVEC LE NOUVEAU PROGRAMME STI2D (i2d, 2i2d) ET L'ENSEIGNEMENT DE SPECIALITE Sciences de l'Ingénieur.** 
