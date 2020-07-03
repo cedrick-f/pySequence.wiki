@@ -1,9 +1,10 @@
-# pySéquence 8 #
-[[images/Logo.png]]
+# ![](Logo_60.png)  pySéquence 8
+
+
 _**pySequence 8**_ est un logiciel **[libre](http://www.gnu.org/licenses/gpl.html)** qui permet d'aider les professeurs à :
-  * élaborer des séquences pédagogiques
-  * décrire et valider des projets
-  * établir une progression pédagogique
+  * élaborer des **séquences** pédagogiques
+  * décrire et valider des **projets**
+  * établir une **progression** pédagogique
 
 Dans le domaine des _**Sciences de l'Ingénieur**_, des _**Sciences Industrielles**_ et d'_**Informatique**_
 
